@@ -1,0 +1,78 @@
+<html>
+
+<head>
+<style>
+Body{background-image: url('se.png');
+background-size:100% 100%;
+background-attachment:fixed;
+
+td {
+color:rgb(198, 231, 255);
+
+}
+
+input[type="number"] {
+  width: 37px;
+  height: 20px;
+}
+}
+</style>
+<script>
+
+function updatePrice(itemPrice, itemId) {
+    var quantity = document.getElementById(itemId).value;
+    var totalPrice = itemPrice * quantity;
+    document.getElementById(itemId + '_totalPrice').innerText = "totle: " + totalPrice + "$";
+}
+</script>
+
+</head>
+<body>
+<header style="background-color: rgb(30, 62, 98);text-align: center ">
+<h2 id="up">oriental food</h2><h2 >Starsea </h2>
+</header>
+<ol type="I"><li><h2 style="color:rgb(198, 231, 255);"> <a href ="index.html">Menu</a></h2></li></ol>
+
+
+<ol type="I"><!-- alarqam romanea-->
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Chicken biryani</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="de.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">70$ <br><h5 style="color:rgb(198, 231, 255);">Chicken with biryani and salad</h5></td></tr>
+</table>
+<input type="number" id="Chicken_biryani" value="1" min="1" oninput="updatePrice(70, 'Chicken_biryani')">
+<p id="Chicken_biryani_totalPrice">70$</p>
+
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);"> saudi Kabsa</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="ka.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">45$ <br><h5 style="color:rgb(198, 231, 255);">Chicken kabsa at pinausukang kanin</h5></td></tr>
+</table>
+<input type="number" id="saudi_Kabsa" value="1" min="1" oninput="updatePrice(45, 'saudi_Kabsa')">
+<p id="saudi_Kabsa_totalPrice">45$</p>
+
+<table cellpadding="10" cellspacing="0">
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);"> Arayes</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="7.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">75$ <br><h5 style="color:rgb(198, 231, 255);">Naglalaman ito ng mga tinadtad na gulay, tinadtad na karne at mainit na paminta</h5></td></tr>
+</ol>
+</table>
+<input type="number" id="Arayes" value="1" min="1" oninput="updatePrice(75, 'Arayes')">
+<p id="Arayes_totalPrice">75$</p>
+
+</body>
+
+<footer style="background-color: rgb(212, 246, 255); text-align: center">
+
+<h3><a href="#up">TOP</a></h3>
+</footer>
+
+</html>
+
+

@@ -1,0 +1,95 @@
+<html>
+<head>
+<style>
+Body{background-image: url('o.png');
+background-size:100% 100%;
+background-attachment:fixed;
+td {
+color:rgb(198, 231, 255);
+}
+input[type="number"] {
+  width: 37px;
+  height: 20px;
+}
+</style>
+<script>
+function updatePrice(itemPrice, itemId) {
+    var quantity = document.getElementById(itemId).value;
+    var totalPrice = itemPrice * quantity;
+    document.getElementById(itemId + '_totalPrice').innerText = "totle: " + totalPrice + "$";
+}
+</script>
+</head>
+<body>
+<header style="background-color: rgb(212, 246, 255); text-align: center">
+<h2 id="up">Natural drinks</h2>
+</header>
+<ol type="I">
+<li><h2 style="color:rgb(198, 231, 255);"> <a href = "index.html" >Menu</a></h2></li></ol>
+
+
+<ol type="i" >
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Natural orange juice </h3></li></td></tr>
+</table>
+<table>
+<tr><td><img src="jp.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">10$ <br></td></tr>
+</table>
+<input type="number" id="Natural_orange_juice" value="1" min="1" oninput="updatePrice(10, 'Natural_orange_juice')">
+<p id="Natural_orange_juice_totalPrice">10$</p>
+
+
+<table cellpadding="10" cellspacing="0">
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Lemon juice</h3></li></td></tr>
+</table>
+<table>
+<tr><td><img src="le.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">10$ <br><h5 style="color:rgb(198, 231, 255);"> Iced drink on mint and lemon</h5></td></tr>
+</table>
+<input type="number" id="Lemon_juice" value="1" min="1" oninput="updatePrice(10, 'Lemon_juice')">
+<p id="Lemon_juice_totalPrice">10$</p>
+
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Fruit cocktail</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="fu.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">8$ <br><h5 style="color:rgb(198, 231, 255);"> It contains bananas,banawberries,oranges,<br>berries,honey,and the milk is cold </h5></td></tr>
+</table>
+<input type="number" id="Fruit_cocktail" value="1" min="1" oninput="updatePrice(8, 'Fruit_cocktail')">
+<p id="Fruit_cocktail_totalPrice">8$</p>
+
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Frolla drink</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="u.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">10$ <br><h5 style="color:rgb(198, 231, 255);"> Contains fruit and milk</h5></td></tr>
+</table>
+<input type="number" id="Frolla_drink" value="1" min="1" oninput="updatePrice(10, 'Frolla_drink')">
+<p id="Frolla_drink_totalPrice">10$</p>
+
+<table cellpadding="10" cellspacing="0" >
+<tr><td align="center" style="padding-bottom:0px"><li><h3 style="color:rgb(198, 231, 255);">Mohito berry</h3></li></td></tr>
+</table>
+<table>
+<tr><td style="padding:0;" ><img src="i.png" width="100" height="100"  ></td>
+<td style="padding-left:5px;">15$ <br><h5 style="color:rgb(198, 231, 255);">Iced mojito with berries and mints and a soft drink</h5></td></tr>
+</table>
+<input type="number" id="Mohito_berry" value="1" min="1" oninput="updatePrice(15, 'Mohito_berry')">
+<p id="Mohito_berry_totalPrice">15$</p>
+
+
+
+
+</body>
+
+<footer style="background-color: rgb(212, 246, 255); text-align: center">
+
+<h3><a href="#up">TOP</a></h3>
+</footer>
+
+
+
+</html>
